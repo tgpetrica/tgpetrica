@@ -1,38 +1,61 @@
-##  About Me
+## 👋 About Me
 
-🎓 I'm currently a student in Economic Cybernetics.  
-🔎 I love exploring the intersection of economics, data science and technology.  
-✈️ Enthusiast for aviation-related projects and geospatial analysis.  
-🤝 Active in voluntary work.
+🎓 Graduate in Economic Cybernetics, currently pursuing a Professional Master's degree in Integrated Information Systems, alongside a Psychopedagogical Training Programme.
 
----
+📊 Interested in econometrics, economic modelling, data science and decision-support systems.
 
-##  Technical Skills
+💻 Passionate about applying information technology to complex economic and operational challenges.
 
-- **Languages:** R, Python (statistical analysis, data science), Java, C++ (OOP), JavaScript (Node.js)
-- **Data & Stats:** Statistical modeling, data visualization, econometrics
-- **Web Development:** Node.js for web applications
-- **Geospatial:** QGIS
-- **Other Tools:** Git, GitHub, Adobe Illustrator
+✈️ Aviation enthusiast with a particular interest in air traffic management, operational research, airspace modelling and geospatial analysis.
+
+📚 Interested in computer science education and knowledge sharing.
+
+🤝 Actively involved in volunteering, student representation and community development.
 
 ---
 
-##  GitHub Stats
+## 🛠️ Technical Skills
 
-![tgpetrica's GitHub stats](https://github-readme-stats.vercel.app/api?username=tgpetrica&show_icons=true&theme=default)
+- **Programming Languages:** Python, R, Java, C++, JavaScript
+- **Data Science & Econometrics:** Statistical modelling, time series analysis, economic modelling, data visualization and simulation
+- **Databases:** SQL, Oracle SQL, PL/SQL
+- **Enterprise Information Systems:** SAP Fiori, familiarity with SAP MM and FI business processes
+- **Geospatial Analysis:** QGIS, GeoJSON, spatial data processing
+- **Modelling & Simulation:** Agent-based modelling, NetLogo, Monte Carlo simulation
+- **Development Tools:** Git, GitHub
+- **Other Tools:** Microsoft Excel, Adobe Illustrator
 
 ---
 
-##  Connect with Me
+## 🔬 Areas of Interest
+
+- Econometrics and applied statistics
+- Economic cybernetics and complex systems
+- Integrated information systems
+- Operational research and decision-support systems
+- Aviation economics and air traffic flow management
+- Geospatial analysis and airspace modelling
+- Computer science and educational technologies
+
+---
+
+## 📈 GitHub Stats
+
+![tgpetrica's GitHub stats](https://github-readme-stats.vercel.app/api?username=tgpetrica&show_icons=true&theme=dark)
+
+---
+
+## 🌍 Connect with Me
 
 - [LinkedIn](https://linkedin.com/in/tgpetrica)
 
 ---
 
-##  Hobbies & Fun Facts
+## 🎯 Beyond Tech
 
-- Photography enthusiast 📷
-- Skateboarding 🛹
-- Always _hungry_ to learn something new!
+- 📷 Photography
+- ✈️ Aviation and transportation systems
+- 🚴 Cycling and running
+- 🌐 Foreign languages and intercultural experiences
 
-
+*curious, learning and exploring the connections between economics, tech and the real world*
